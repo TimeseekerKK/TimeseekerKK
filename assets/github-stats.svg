@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 450 219" fill="none" role="img" aria-labelledby="descId">
         <title id="titleId">Timeseeker's GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits: 274, Total PRs: 29, Total Issues: 4, Contributed to (last year): 4. Authored commits matched by account ID or confirmed historical author email in public + private repositories, all current branches, including merges, deduplicated by SHA across repositories. Scanned 13 repositories and 25 branches. Last synced: 2026-11-30 06:43:41 (UTC+8).</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits: 273, Total PRs: 29, Total Issues: 4, Contributed to (last year): 3. Authored commits matched by account ID or confirmed historical author email in public + private repositories, all current branches, including merges, deduplicated by SHA across repositories. Scanned 13 repositories and 26 branches. Last synced: 2026-12-01 15:00:21 (UTC+8).</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -134,7 +134,7 @@
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
 
       <text class="stat  bold" y="12.5">Total Commits:</text>
-      <text class="stat  bold" x="204.01" y="12.5" data-testid="commits">274</text>
+      <text class="stat  bold" x="204.01" y="12.5" data-testid="commits">273</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -152,10 +152,10 @@
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
 
       <text class="stat  bold" y="12.5">Contributed to (last year):</text>
-      <text class="stat  bold" x="204.01" y="12.5" data-testid="contribs">4</text>
+      <text class="stat  bold" x="204.01" y="12.5" data-testid="contribs">3</text>
     </g>
   </g>
     </svg>
 
         </g>
-      <text data-testid="sync-time" x="25" y="204" class="stat bold">Last synced: 2026-11-30 06:43:41 (UTC+8)</text></svg>
+      <text data-testid="sync-time" x="25" y="204" class="stat bold">Last synced: 2026-12-01 15:00:21 (UTC+8)</text></svg>
