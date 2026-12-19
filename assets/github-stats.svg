@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 450 219" fill="none" role="img" aria-labelledby="descId">
         <title id="titleId">Timeseeker's GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits: 341, Total PRs: 32, Total Issues: 7, Contributed to (last year): 6. Authored commits matched by account ID or confirmed historical author email in public + private repositories, all current branches, including merges, deduplicated by SHA across repositories. Scanned 15 repositories and 29 branches. Last synced: 2026-12-19 04:36:56 (UTC+8).</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits: 346, Total PRs: 35, Total Issues: 8, Contributed to (last year): 6. Authored commits matched by account ID or confirmed historical author email in public + private repositories, all current branches, including merges, deduplicated by SHA across repositories. Scanned 15 repositories and 29 branches. Last synced: 2026-12-20 03:52:54 (UTC+8).</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 214.25557592532266;
+        stroke-dashoffset: 211.6734980795441;
       }
     }
 
@@ -134,19 +134,19 @@
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
 
       <text class="stat  bold" y="12.5">Total Commits:</text>
-      <text class="stat  bold" x="204.01" y="12.5" data-testid="commits">341</text>
+      <text class="stat  bold" x="204.01" y="12.5" data-testid="commits">346</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
 
       <text class="stat  bold" y="12.5">Total PRs:</text>
-      <text class="stat  bold" x="204.01" y="12.5" data-testid="prs">32</text>
+      <text class="stat  bold" x="204.01" y="12.5" data-testid="prs">35</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
 
       <text class="stat  bold" y="12.5">Total Issues:</text>
-      <text class="stat  bold" x="204.01" y="12.5" data-testid="issues">7</text>
+      <text class="stat  bold" x="204.01" y="12.5" data-testid="issues">8</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -158,4 +158,4 @@
     </svg>
 
         </g>
-      <text data-testid="sync-time" x="25" y="204" class="stat bold">Last synced: 2026-12-19 04:36:56 (UTC+8)</text></svg>
+      <text data-testid="sync-time" x="25" y="204" class="stat bold">Last synced: 2026-12-20 03:52:54 (UTC+8)</text></svg>
